@@ -1,4 +1,4 @@
-# Objetivos do Projeto
+## Objetivos do Projeto
 
 Você deve estar se perguntando qual é o propósito deste projeto e como ele poderia beneficiá-lo.   
 Este projeto surge da necessidade de oferecer aos clientes uma experiência mais autônoma e conveniente. Ao utilizar o aplicativo de cardápio, os clientes não precisarão mais depender exclusivamente dos garçons para realizar novos pedidos sempre que desejarem. Isso não apenas proporciona mais liberdade e controle aos clientes, mas também pode reduzir os custos operacionais do restaurante, uma vez que a necessidade de um grande número de garçons pode ser significativamente reduzida.   
@@ -16,4 +16,4 @@ Assim, o projeto busca otimizar a eficiência e a satisfação do cliente, ao me
    - Redução de erros de comunicação.
    - Permite que a equipe da cozinha se prepare melhor para atender à demanda.
 - Fidelização de Clientes: 
-   - Proporciona uma experiência mais personalizada, memorável e agradavel. 
+   - Proporciona uma experiência mais personalizada, memorável e agradável. 
