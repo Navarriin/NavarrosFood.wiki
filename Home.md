@@ -11,7 +11,8 @@ Os clientes terão a liberdade de escolher seus itens preferidos e adicioná-los
 - Capacidade de adicionar descrições personalizadas aos itens do pedido.
 - Capacidade de adicionar mais itens ou remover itens do pedido.
 - Botão "Solicitar Pedido" para enviar o pedido para a cozinha.
-
+ 
+---
 
 ## Objetivos do Projeto
 
