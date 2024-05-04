@@ -36,7 +36,7 @@ Assim, o projeto busca otimizar a eficiência e a satisfação do cliente, ao me
 
 ---
 
-## Como Funcionará
+## Funcionamento
 Para facilitar a compreensão do processo, vamos visualizar como as interações serão conduzidas:
 
 - Cliente: O cliente se comunicará exclusivamente com o caixa.
@@ -70,4 +70,39 @@ classDiagram
     Cozinha --> Caixa: pedidoFinalizado
     Caixa --> Garcom: pedidoFinalizado
     Garcom --> Cliente: entregaPedido, atendeChamada
+```
+---
+## Linguagens e Frameworks
+
+Para o desenvolvimento deste projeto, optei por utilizar Java com Spring para o back-end, Angular para o front-end, Docker para a virtualização de contêineres e PostgreSQL como banco de dados. Além de refletir minha familiaridade e afinidade com essas tecnologias, essa escolha considera a sinergia excepcional que elas oferecem em conjunto. O Java com Spring proporciona uma base robusta e confiável para a lógica de negócios, enquanto o Angular oferece uma experiência de usuário dinâmica e responsiva.   
+ O Docker simplifica a implantação e o gerenciamento de aplicativos por meio de contêineres isolados, garantindo consistência entre ambientes de desenvolvimento, teste e produção. Por fim, o PostgreSQL, conhecido por sua confiabilidade e desempenho, atende às necessidades de armazenamento de dados do projeto. Combinadas, essas tecnologias fornecem uma solução poderosa e eficiente para atender aos requisitos do projeto de forma eficaz e escalável.
+
+---
+## Arquitetura
+
+Optei por adotar a arquitetura MVC (Model-View-Controller) para este projeto, pois acredito que suas características se alinham de forma ideal com o que eu preciso. A divisão clara de responsabilidades entre Modelo, Visão e Controlador oferece uma estrutura organizada e flexível, que promove a escalabilidade e a manutenibilidade do código. Além disso, a separação de preocupações proporcionada pelo MVC facilita a implementação de testes automatizados robustos, garantindo a qualidade do software. Considerando minha experiência prévia com essa arquitetura e as demandas deste projeto, sei que o uso do MVC será uma ótima escolha para alcançar meu objetivo.
+
+#### Algumas de suas vantagens
+- Separação de Preocupações: Uma das maiores vantagens do MVC é a clara separação de responsabilidades entre os componentes Model, View e Controller. Isso facilita a manutenção do código, melhora a legibilidade e permite que diferentes partes da aplicação evoluam independentemente umas das outras.
+- Reutilização de Componentes: Com a divisão clara entre Model, View e Controller, é mais fácil reutilizar cada componente em diferentes partes da aplicação ou mesmo em diferentes projetos.
+- Facilidade de Teste: Como cada componente do MVC pode ser testado de forma independente, isso facilita a criação de testes automatizados robustos para garantir a qualidade do código.
+- Flexibilidade na Interface do Usuário: A separação da lógica de apresentação (View) e da lógica de negócios (Model e Controller) permite que diferentes interfaces do usuário sejam facilmente desenvolvidas sem afetar o restante da aplicação.
+
+#### Visualização 
+
+``` mermaid
+graph TD
+    subgraph Controller
+        C(Controller)
+    end
+    subgraph View
+        V(View)
+    end
+    subgraph Model
+        M(Modelo)
+    end
+    C --> M
+    M --> C
+    C --> V
+    V --> C
 ```
