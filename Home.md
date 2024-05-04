@@ -33,3 +33,37 @@ Assim, o projeto busca otimizar a eficiência e a satisfação do cliente, ao me
    - Permite que a equipe da cozinha se prepare melhor para atender à demanda.
 - Fidelização de Clientes: 
    - Proporciona uma experiência mais personalizada, memorável e agradável. 
+
+---
+
+## Como Funcionará
+
+Cliente irá se comunicar apenas com o Caixa e o Caixa será responsável por se comunicar com a Cozinha ou com o Garçom.
+Lendo parece meio confuso, mas para facilitar a compreensão eu irei demonstrar visualmente:
+
+#### Visualização em Mermaid
+
+classDiagram
+    class Cliente {
+        + solicitarPedido()
+    }
+    class Caixa {
+        + receberPedido()
+        + chamarGarçom()
+        + encaminharPedidoParaCozinha()
+    }
+    class Cozinha {
+        + receberPedido()
+        + pedidoFinalizado()
+    }
+    class Garcom {
+        + atenderPedido()
+    }
+    Cliente --> Caixa: solicitarPedido
+    Caixa --> Garcom: chamarGarçom
+    Caixa --> Cozinha: encaminharPedidoParaCozinha
+    Cozinha --> Caixa: pedidoFinalizado
+    Caixa --> Garcom: pedidoFinalizado
+    Garcom --> Cliente: entregaPedido, atendeChamada
+
+
