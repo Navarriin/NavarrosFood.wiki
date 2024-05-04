@@ -70,5 +70,4 @@ classDiagram
     Cozinha --> Caixa: pedidoFinalizado
     Caixa --> Garcom: pedidoFinalizado
     Garcom --> Cliente: entregaPedido, atendeChamada
-
 ```
