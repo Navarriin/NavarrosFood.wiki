@@ -37,33 +37,38 @@ Assim, o projeto busca otimizar a eficiência e a satisfação do cliente, ao me
 ---
 
 ## Como Funcionará
+Para facilitar a compreensão do processo, vamos visualizar como as interações serão conduzidas:
 
-Cliente irá se comunicar apenas com o Caixa e o Caixa será responsável por se comunicar com a Cozinha ou com o Garçom.
-Lendo parece meio confuso, mas para facilitar a compreensão eu irei demonstrar visualmente:
+- Cliente: O cliente se comunicará exclusivamente com o caixa.
+- Caixa: Será o intermediário principal, encarregado de se comunicar tanto com a cozinha quanto com o garçom.   
+Essa abordagem simplifica a dinâmica e clarifica os papéis de cada participante no processo de atendimento ao cliente.
 
-#### Visualização em Mermaid
+#### Visualização do Funcionamento
 
+``` mermaid
 classDiagram
     class Cliente {
-        + solicitarPedido()
+        solicitarPedido()
+        chamarGarçom()
     }
     class Caixa {
-        + receberPedido()
-        + chamarGarçom()
-        + encaminharPedidoParaCozinha()
+        receberPedido()
+        chamarGarçom()
+        encaminharPedidoParaCozinha()
     }
     class Cozinha {
-        + receberPedido()
-        + pedidoFinalizado()
+        receberPedido()
+        pedidoFinalizado()
     }
     class Garcom {
-        + atenderPedido()
+        entregarPedido()
+        locomoverParaMesa()
     }
-    Cliente --> Caixa: solicitarPedido
+    Cliente --> Caixa: solicitarPedido, chamarGarçom
     Caixa --> Garcom: chamarGarçom
     Caixa --> Cozinha: encaminharPedidoParaCozinha
     Cozinha --> Caixa: pedidoFinalizado
     Caixa --> Garcom: pedidoFinalizado
     Garcom --> Cliente: entregaPedido, atendeChamada
 
-
+```
