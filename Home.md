@@ -106,3 +106,25 @@ graph TD
     C --> V
     V --> C
 ```
+
+---
+
+## Infraestrutura e Custos
+
+### Infraestrutura do Funcionamento 
+
+Neste projeto, usaremos Websockets para manter uma comunicação stateful. Que seria um tipo de comunicação em que o estado (state) da conexão entre os participantes é mantido ao longo do tempo. Em outras palavras, o sistema ou protocolo que suporta comunicação stateful é capaz de lembrar o contexto ou a condição atual da interação entre os participantes, permitindo que eles continuem de onde pararam, mesmo após intervalos ou interrupções na comunicação.
+
+#### visualização 
+
+![Fluxo de comunicação](https://github.com/Navarriin/MenuRestaurant/assets/139160874/6136527a-9470-45ee-ac37-2dabf49adc94)
+
+#### Plataformas e Custos
+
+A seleção das plataformas para implantação foi cuidadosamente realizada, considerando tanto as vantagens oferecidas quanto os custos associados. Optamos por utilizar as versões gratuitas tanto do Vercel quanto do Render, pois atendem perfeitamente às nossas necessidades. Além disso, para facilitar a visualização e compreensão dos custos envolvidos, apresentamos uma tabela detalhando essas informações.
+
+| **Plataforma** | **Gratuito** | **Pago** |
+|:-------------:|-------------|-------------|
+| Vercel | Até 1 milhão de requisições | Após 1 milhão, $20,00 por mês |
+| Render | Até 100GB <br> Até 500 minutos de pipeline por mês | $30 a cada 100GB a mais <br> Após 500 minutos, $5 a cada 1000 minutos |
+             
