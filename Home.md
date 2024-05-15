@@ -20,7 +20,7 @@ Você deve estar se perguntando qual é o propósito deste projeto e como ele po
 Este projeto surge da necessidade de oferecer aos clientes uma experiência mais autônoma e conveniente. Ao utilizar o aplicativo de cardápio, os clientes não precisarão mais depender exclusivamente dos garçons para realizar novos pedidos sempre que desejarem. Isso não apenas proporciona mais liberdade e controle aos clientes, mas também pode reduzir os custos operacionais do restaurante, uma vez que a necessidade de um grande número de garçons pode ser significativamente reduzida.   
 Assim, o projeto busca otimizar a eficiência e a satisfação do cliente, ao mesmo tempo em que oferece benefícios tangíveis para o restaurante.
 
-### Detalhamento de alguns objetivos
+### Detalhamentos
 
 - Benefícios para o Cliente: 
    - Uma experiência de pedido mais rápida e conveniente. 
@@ -40,7 +40,7 @@ Assim, o projeto busca otimizar a eficiência e a satisfação do cliente, ao me
 Para facilitar a compreensão do processo, vamos visualizar como as interações serão conduzidas:
 
 - Cliente: O cliente se comunicará exclusivamente com o caixa.
-- Caixa: Será o intermediário principal, encarregado de se comunicar tanto com a cozinha quanto com o garçom.   
+- Caixa: Será o intermediário principal, encarregado de se comunicar tanto com a cozinha quanto com o cliente.   
 Essa abordagem simplifica a dinâmica e clarifica os papéis de cada participante no processo de atendimento ao cliente.
 
 #### Visualização do Funcionamento
@@ -49,27 +49,18 @@ Essa abordagem simplifica a dinâmica e clarifica os papéis de cada participant
 classDiagram
     class Cliente {
         solicitarPedido()
-        chamarGarçom()
     }
     class Caixa {
         receberPedido()
-        chamarGarçom()
         encaminharPedidoParaCozinha()
     }
     class Cozinha {
         receberPedido()
         pedidoFinalizado()
     }
-    class Garcom {
-        entregarPedido()
-        locomoverParaMesa()
-    }
-    Cliente --> Caixa: solicitarPedido, chamarGarçom
-    Caixa --> Garcom: chamarGarçom
+    Cliente --> Caixa: solicitarPedido
     Caixa --> Cozinha: encaminharPedidoParaCozinha
     Cozinha --> Caixa: pedidoFinalizado
-    Caixa --> Garcom: pedidoFinalizado
-    Garcom --> Cliente: entregaPedido, atendeChamada
 ```
 ---
 ## Linguagens e Frameworks
